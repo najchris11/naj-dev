@@ -52,7 +52,6 @@ export default function Hero() {
           </div>
           {/* Right Column */}
           <div className='relative'>
-            <div className='absolute -inset-1 rounded-lg bg-gradient-to-br from-primary/30 to-primary/5 blur-sm' />
             <Image
               className='relative w-full rounded-lg border border-border object-cover shadow-md'
               src='/images/main photo.jpg'

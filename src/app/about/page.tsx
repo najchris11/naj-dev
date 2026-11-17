@@ -80,7 +80,7 @@ const AboutPage = () => {
               Comprehensive Cancer Center&apos;s site.
             </p>
             <p className='text-xs'>
-              🇫🇷 Fluent in French (Native / Bilingual proficiency)
+              Fluent in French (Native / Bilingual proficiency)
             </p>
           </CardContent>
         </Card>
@@ -139,24 +139,22 @@ const AboutPage = () => {
               <li>
                 <strong className='text-foreground'>
                   Internal Mobility - JPMC Global Hackathon 2025
-                </strong>{' '}
-                — 1st place out of 64 Columbus teams building an internal
+                </strong>: 1st place out of 64 Columbus teams building an internal
                 mobility assistant with NLP + OpenAI.
               </li>
               <li>
                 <strong className='text-foreground'>
                   CTRL-R - JPMC Code for Good 2023
-                </strong>{' '}
-                — 1st place project to make a digital literacy platform in 24
+                </strong>: 1st place project to make a digital literacy platform in 24
                 hours.
               </li>
               <li>
-                <strong className='text-foreground'>SnapVault</strong> — App
+                <strong className='text-foreground'>SnapVault</strong>: App
                 that houses a pipeline to archive a user&apos;s Snapchat
                 Memories for media ownership and portability.
               </li>
               <li>
-                <strong className='text-foreground'>HDNCHQ Server</strong> —
+                <strong className='text-foreground'>HDNCHQ Server</strong>:
                 Self-hosted Plex, Nextcloud, and Vaultwarden with Docker,
                 improving uptime from 40% to 95%.
               </li>
@@ -181,7 +179,7 @@ const AboutPage = () => {
               people at scale.
             </p>
             <p>
-              On the side, I&apos;m continuing to build out personal projects —
+              On the side, I&apos;m continuing to build out personal projects:
               AI tooling, self-hosted infrastructure, and wherever curiosity
               takes me next.
             </p>
@@ -209,14 +207,14 @@ const AboutPage = () => {
           <div className='grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5'>
             {skills.map(({ category, items }) => (
               <div key={category}>
-                <p className='mb-2 text-sm font-semibold uppercase tracking-wider text-primary'>
+                <p className='mb-2 text-sm font-bold text-primary'>
                   {category}
                 </p>
                 <div className='flex flex-wrap gap-1.5'>
                   {items.map((item) => (
                     <span
                       key={item}
-                      className='rounded-md border border-border bg-muted px-2 py-0.5 text-xs text-muted-foreground'
+                      className='rounded-md border border-border bg-muted px-2.5 py-1 text-xs text-muted-foreground'
                     >
                       {item}
                     </span>
