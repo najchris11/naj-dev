@@ -19,15 +19,15 @@ export default function Hero() {
           {/* Left Column */}
           <div>
             <span className='mb-4 inline-block rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-sm font-medium text-primary'>
-              Android Software Engineer @ Chase
+              Software Engineer, Mobile Development at JPMorgan Chase
             </span>
             <h1 className='text-4xl font-extrabold tracking-tight lg:text-5xl'>
               Christian Coulibaly
             </h1>
             <p className='mt-4 text-xl text-muted-foreground'>
-              I build things for Android, the
-              web, and whatever else in between. From large commercial apps to
-              side projects born from genuine curiosity.
+              I work on the Chase Android app in Kotlin and Jetpack Compose.
+              Outside work I build open-source tools like SnapVault and side
+              projects like CoffeeBuddy, and I run my own home server.
             </p>
             <div className='mt-6 flex flex-wrap gap-4'>
               <Link href='/projects'>
@@ -52,9 +52,8 @@ export default function Hero() {
           </div>
           {/* Right Column */}
           <div className='relative'>
-            <div className='absolute -inset-1 rounded-lg bg-gradient-to-br from-primary/30 to-primary/5 blur-sm' />
             <Image
-              className='relative w-full rounded-lg border border-border object-cover shadow-md'
+              className='w-full rounded-lg border border-border object-cover shadow-md'
               src='/images/main photo.jpg'
               alt='Profile picture of Christian Coulibaly'
               width={800}
