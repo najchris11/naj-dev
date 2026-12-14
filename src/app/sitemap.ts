@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const BASE_URL = 'https://naj-dev.com';
+const BASE_URL = 'https://www.naj-dev.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return ['', '/about', '/projects', '/resume', '/contact'].map((path) => ({
