@@ -1,6 +1,7 @@
 [
   {
     "title": "SnapVault",
+    "featured": true,
     "description": "A cross-platform app that turns a raw Snapchat data export into an organized, deduplicated media library. Rebuilds Snapchat's photo/video overlays into single files.",
     "image": null,
     "imageDescription": null,
@@ -38,6 +39,7 @@
   },
   {
     "title": "JPMorgan Chase — Mobile Development Intern",
+    "featured": true,
     "description": "Working on the Chase Android app — used by 70M+ customers — self-teaching Jetpack Compose and MVVM patterns.",
     "techStack": ["Kotlin", "Jetpack Compose", "MVVM", "Android", "Java"],
     "achievements": [
@@ -51,6 +53,7 @@
   },
   {
     "title": "JPMC Global Hackathon — Internal Mobility Assistant (1st Place, Columbus)",
+    "featured": true,
     "description": "Built an internal mobility assistant to help JPMorgan Chase employees discover and transition into better-aligned roles.",
     "techStack": ["React", "Python", "OpenAI API", "NLP"],
     "achievements": [
@@ -66,6 +69,7 @@
   },
   {
     "title": "JPMorgan Chase — Full Stack Web Development Intern",
+    "featured": true,
     "description": "Modernized an internal financial tool's UI for 1000+ global legal entities, transitioning from a legacy JSP application to a responsive React app.",
     "techStack": ["React", "Redux", "Jest", "Webpack", "TypeScript"],
     "achievements": [
@@ -159,6 +163,7 @@
   },
   {
     "title": "JPMC Code for Good - CTRL-R (1st Place, Pyramid CDC)",
+    "featured": true,
     "description": "A digital literacy platform built in 24 hours for Pyramid CDC, a Columbus non-profit improving digital access in underserved Ohio communities.",
     "techStack": ["React", "Node.js", "Firebase", "Tailwind CSS", "AWS EC2"],
     "achievements": [
@@ -188,6 +193,7 @@
   },
   {
     "title": "HDNCHQ Server Management",
+    "featured": true,
     "description": "Managed and optimized a personal server for hosting media and productivity tools.",
     "techStack": ["Unraid", "Docker", "SWAG", "Cloudflare Tunnels", "OpenWRT"],
     "achievements": [

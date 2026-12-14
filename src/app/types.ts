@@ -10,6 +10,7 @@ export interface Project {
   role?: string;
   achievements?: string[];
   status?: string;
+  featured?: boolean;
   date: string;
   additionalNotes?: string;
 }

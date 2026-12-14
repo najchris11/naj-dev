@@ -151,7 +151,13 @@ const ProjectModal = ({ project }: { project: Project }) => (
   </DialogContent>
 );
 
-const ProjectRow = ({ project, index }: { project: Project; index: number }) => (
+const ProjectRow = ({
+  project,
+  priority,
+}: {
+  project: Project;
+  priority: boolean;
+}) => (
   <Dialog>
     <DialogTrigger asChild>
       <button className='group flex w-full cursor-pointer items-start gap-4 rounded-lg px-3 py-4 text-left transition-colors hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50'>
@@ -164,7 +170,7 @@ const ProjectRow = ({ project, index }: { project: Project; index: number }) => 
               fill
               sizes='80px'
               className='object-cover'
-              priority={index < 6}
+              priority={priority}
             />
           ) : (
             <span className='flex h-full w-full items-center justify-center text-xl font-bold text-muted-foreground'>
@@ -237,13 +243,38 @@ const ProjectRow = ({ project, index }: { project: Project; index: number }) => 
   </Dialog>
 );
 
+const ProjectSection = ({
+  title,
+  projects,
+  priorityCount = 6,
+}: {
+  title: string;
+  projects: Project[];
+  priorityCount?: number;
+}) => (
+  <section>
+    <h2 className='px-3 pb-2 text-sm font-semibold uppercase tracking-wider text-primary'>
+      {title}
+    </h2>
+    <div className='divide-y divide-border'>
+      {projects.map((project, index) => (
+        <ProjectRow
+          key={project.title}
+          project={project}
+          priority={index < priorityCount}
+        />
+      ))}
+    </div>
+  </section>
+);
+
 const ProjectsPage = () => {
   const [search, setSearch] = useState('');
   const [activeFilter, setActiveFilter] = useState<string>('All');
 
-  const filtered = useMemo(() => {
+  const { featured, earlier } = useMemo(() => {
     const q = search.toLowerCase();
-    return (projectsData as Project[]).filter((p) => {
+    const matches = (projectsData as Project[]).filter((p) => {
       const matchesFilter = activeFilter === 'All' || p.status === activeFilter;
       const matchesSearch =
         !q ||
@@ -252,6 +283,10 @@ const ProjectsPage = () => {
         p.techStack?.some((t) => t.toLowerCase().includes(q));
       return matchesFilter && matchesSearch;
     });
+    return {
+      featured: matches.filter((p) => p.featured),
+      earlier: matches.filter((p) => !p.featured),
+    };
   }, [search, activeFilter]);
 
   return (
@@ -259,8 +294,7 @@ const ProjectsPage = () => {
       <div className='mx-auto max-w-3xl px-6 pb-4 pt-8'>
         <h1 className='text-4xl font-extrabold tracking-tight'>Projects</h1>
         <p className='mt-2 text-muted-foreground'>
-          {filtered.length} project{filtered.length !== 1 ? 's' : ''} across web
-          dev, systems, hardware, and more.
+          Professional work and hackathons first, earlier projects below.
         </p>
 
         {/* Filters & search */}
@@ -293,15 +327,22 @@ const ProjectsPage = () => {
 
       {/* List */}
       <div className='mx-auto max-w-3xl px-6 pb-8'>
-        {filtered.length > 0 ? (
-          <div className='divide-y divide-border'>
-            {filtered.map((project, index) => (
-              <ProjectRow key={project.title} project={project} index={index} />
-            ))}
-          </div>
-        ) : (
+        {featured.length + earlier.length === 0 ? (
           <div className='py-20 text-center text-muted-foreground'>
             No projects match your search.
+          </div>
+        ) : (
+          <div className='space-y-10'>
+            {featured.length > 0 && (
+              <ProjectSection title='Selected work' projects={featured} />
+            )}
+            {earlier.length > 0 && (
+              <ProjectSection
+                title='Earlier work'
+                projects={earlier}
+                priorityCount={0}
+              />
+            )}
           </div>
         )}
       </div>
