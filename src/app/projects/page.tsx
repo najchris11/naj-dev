@@ -74,24 +74,24 @@ const ProjectModal = ({ project }: { project: Project }) => (
       <div className='flex flex-wrap gap-x-6 gap-y-1 text-sm text-muted-foreground'>
         {project.role && (
           <span>
-            <strong className='text-foreground'>Role</strong> — {project.role}
+            <strong className='text-foreground'>Role:</strong> {project.role}
           </span>
         )}
         <span>
-          <strong className='text-foreground'>Date</strong> — {project.date}
+          <strong className='text-foreground'>Date:</strong> {project.date}
         </span>
       </div>
 
       {project.techStack && project.techStack.length > 0 && (
         <div>
-          <p className='mb-2 text-sm font-semibold uppercase tracking-wider text-primary'>
+          <p className='mb-2 text-sm font-bold text-primary'>
             Tech Stack
           </p>
           <div className='flex flex-wrap gap-1.5'>
             {project.techStack.map((tech) => (
               <span
                 key={tech}
-                className='rounded-md border border-border bg-muted px-2 py-0.5 text-xs text-muted-foreground'
+                className='rounded-md border border-border bg-muted px-2.5 py-1 text-xs text-muted-foreground'
               >
                 {tech}
               </span>
@@ -102,7 +102,7 @@ const ProjectModal = ({ project }: { project: Project }) => (
 
       {project.achievements && project.achievements.length > 0 && (
         <div>
-          <p className='mb-2 text-sm font-semibold uppercase tracking-wider text-primary'>
+          <p className='mb-2 text-sm font-bold text-primary'>
             Highlights
           </p>
           <ul className='space-y-1.5'>
@@ -218,7 +218,7 @@ const ProjectRow = ({ project, index }: { project: Project; index: number }) => 
                 </span>
               ))}
               {project.techStack.length > 5 && (
-                <span className='rounded-md bg-muted px-2 py-0.5 text-xs text-muted-foreground'>
+                <span className='rounded-md bg-muted px-2.5 py-1 text-xs text-muted-foreground'>
                   +{project.techStack.length - 5}
                 </span>
               )}
@@ -270,7 +270,7 @@ const ProjectsPage = () => {
               <button
                 key={f}
                 onClick={() => setActiveFilter(f)}
-                className={`rounded-full border px-3 py-1 text-sm font-medium transition-colors ${
+                className={`rounded-full border px-3 py-2 text-sm font-medium transition-colors active:scale-[0.97] motion-reduce:active:transform-none ${
                   activeFilter === f
                     ? 'border-primary bg-primary text-primary-foreground'
                     : 'border-border bg-background text-muted-foreground hover:border-primary/50 hover:text-foreground'
@@ -286,7 +286,7 @@ const ProjectsPage = () => {
             placeholder='Search by name or tech…'
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className='ml-auto h-8 w-full max-w-xs rounded-md border border-border bg-background px-3 text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 sm:w-56'
+            className='ml-auto h-8 w-full max-w-xs rounded-md border border-muted-foreground bg-background px-3 text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 sm:w-56'
           />
         </div>
       </div>
