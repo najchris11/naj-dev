@@ -24,6 +24,79 @@
     "date": "December 2025 - Present"
   },
   {
+    "title": "Open Music Wrapped",
+    "description": "Turns public ListenBrainz listening history into an interactive year-in-music recap. Pick a username and a year, and it builds the recap.",
+    "techStack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Recharts",
+      "Tailwind CSS"
+    ],
+    "status": "In Progress",
+    "date": "December 2026 - Present"
+  },
+  {
+    "title": "Kalshi Client",
+    "description": "A private web client for the Kalshi prediction-market exchange. There is no public repo, so ask me about it.",
+    "techStack": [
+      "TypeScript",
+      "React",
+      "Node.js"
+    ],
+    "status": "In Progress",
+    "date": "October 2026 - Present"
+  },
+  {
+    "title": "CoffeeBuddy",
+    "description": "A caffeine tracker for Android and iOS. It estimates how much caffeine is left and when to stop for your bedtime, using one shared Kotlin engine under native apps.",
+    "techStack": [
+      "Kotlin Multiplatform",
+      "Jetpack Compose",
+      "SwiftUI",
+      "Room"
+    ],
+    "status": "In Progress",
+    "date": "October 2026 - Present"
+  },
+  {
+    "title": "CanvasDL",
+    "description": "A Chrome extension that archives your Canvas courses into an offline, searchable site before you lose access. Saves assignments, grades, modules, discussions and files into one zip.",
+    "githubRepo": "https://github.com/najchris11/canvasdl",
+    "techStack": [
+      "Chrome Extension (Manifest V3)",
+      "TypeScript",
+      "Vite",
+      "JSZip",
+      "lunr.js"
+    ],
+    "status": "In Progress",
+    "date": "May 2026 - Present"
+  },
+  {
+    "title": "PairUp",
+    "description": "An early-stage startup, co-founded with three other OSU students, to help people find an event and someone to go with. I built the public pitch page.",
+    "role": "Co-founder",
+    "techStack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "status": "In Progress",
+    "date": "March 2026 - Present"
+  },
+  {
+    "title": "Open-Source Contributions",
+    "description": "Pull requests to community-maintained music library and metadata tools, including merged contributions and an open pull request to Beets.",
+    "techStack": [
+      "Python",
+      "C#"
+    ],
+    "status": "Ongoing",
+    "date": "2026 - Present"
+  },
+  {
     "title": "Naj-Dev Portfolio Website",
     "description": "A modern portfolio website showcasing my projects, skills, and experience, built using Next.js and other technologies.",
     "techStack": ["Next.js", "TypeScript", "ShadCN UI", "Vercel"],
