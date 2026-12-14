@@ -6,8 +6,46 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Christian Coulibaly - Mobile Software Engineer at JPMorgan Chase.',
+    'Christian Coulibaly, Software Engineer (Mobile Development) at JPMorgan Chase. Experience, education, skills and current projects.',
 };
+
+const experience = [
+  {
+    role: 'Software Engineer, Mobile Development',
+    org: 'JPMorgan Chase',
+    dates: 'July 2026 - Present',
+  },
+  {
+    role: 'Software Engineering Intern, Mobile Development',
+    org: 'JPMorgan Chase',
+    dates: 'June 2025 - May 2026',
+  },
+  {
+    role: 'Software Engineering Intern, Full Stack Web Development',
+    org: 'JPMorgan Chase',
+    dates: 'June 2024 - May 2025',
+  },
+  {
+    role: 'Web Content Editor',
+    org: 'OSU Wexner Medical Center',
+    dates: 'May 2023 - Aug 2024',
+  },
+  {
+    role: 'B.S., Computer Science and Engineering',
+    org: 'The Ohio State University',
+    dates: 'Graduated May 2026',
+  },
+  {
+    role: 'Recording Secretary',
+    org: 'National Society of Black Engineers, OSU chapter',
+    dates: 'Aug 2023 - May 2026',
+  },
+  {
+    role: 'Active Member',
+    org: 'ColorStack, OSU chapter',
+    dates: 'Aug 2023 - May 2026',
+  },
+];
 
 const skills = [
   {
@@ -51,37 +89,40 @@ const AboutPage = () => {
         <Card className='shadow-md'>
           <CardHeader>
             <CardTitle className='text-3xl font-bold'>
-              Hi, I&apos;m Christian
+              Christian Coulibaly
             </CardTitle>
           </CardHeader>
           <CardContent className='space-y-4 text-muted-foreground'>
             <p>
-              I&apos;m a Computer Science &amp; Engineering graduate from{' '}
+              I&apos;m a software engineer on the Chase Android app at{' '}
+              <strong className='text-foreground'>JPMorgan Chase</strong>,
+              working in Kotlin with Jetpack Compose and MVVM. I started in
+              Chase&apos;s Software Engineering Program as an intern, first on a
+              web team and then on mobile.
+            </p>
+            <p>
+              On the web team I moved an internal financial tool for 1000+
+              global legal entities from JSP to React. On mobile I migrated my
+              team&apos;s merchandising tiles to Jetpack Compose.
+            </p>
+            <p>
+              I graduated from{' '}
               <strong className='text-foreground'>
                 The Ohio State University
               </strong>{' '}
-              where I served as the Recording Secretary of OSU&apos;s{' '}
+              in May 2026 with a B.S. in Computer Science and Engineering. At
+              OSU I was Recording Secretary of the{' '}
               <strong className='text-foreground'>NSBE</strong> chapter and an
               active member of{' '}
-              <strong className='text-foreground'>ColorStack</strong>.
-            </p>
-            <p>
-              I&apos;m an Android Development Engineer at{' '}
-              <strong className='text-foreground'>JPMorgan Chase</strong> using
-              Jetpack Compose and MVVM, working on the Chase Android app.
-            </p>
-            <p>
-              Previously I interned on Chase&apos;s web team, modernizing an
-              internal financial tool for 1000+ global legal entities, and at{' '}
+              <strong className='text-foreground'>ColorStack</strong>. Before
+              that, at{' '}
               <strong className='text-foreground'>
                 OSU&apos;s Wexner Medical Center
               </strong>
-              , where I achieved 100% accessibility compliance across the
-              Comprehensive Cancer Center&apos;s site.
+              , I led the Comprehensive Cancer Center&apos;s move to a new CMS
+              and rebuilt its pages to meet accessibility standards.
             </p>
-            <p className='text-xs'>
-              🇫🇷 Fluent in French (Native / Bilingual proficiency)
-            </p>
+            <p className='text-sm'>Fluent in French.</p>
           </CardContent>
         </Card>
 
@@ -95,8 +136,8 @@ const AboutPage = () => {
           <CardContent className='space-y-4 text-muted-foreground'>
             <ul className='ml-6 list-disc space-y-2'>
               <li>
-                Automating processes in my homelab or relating to music
-                discovery! I recently built a tool that works with{' '}
+                Automating my homelab and anything related to music discovery. I
+                built a tool that works with{' '}
                 <strong className='text-foreground'>
                   <a
                     href='https://beets.io'
@@ -138,27 +179,37 @@ const AboutPage = () => {
             <ul className='ml-6 list-disc space-y-2'>
               <li>
                 <strong className='text-foreground'>
-                  Internal Mobility - JPMC Global Hackathon 2025
+                  JPMC Global Hackathon 2025
                 </strong>{' '}
-                — 1st place out of 64 Columbus teams building an internal
-                mobility assistant with NLP + OpenAI.
+                — 1st place out of 64 Columbus teams, for an internal mobility
+                assistant that matches employees to roles using NLP and OpenAI.
               </li>
               <li>
                 <strong className='text-foreground'>
-                  CTRL-R - JPMC Code for Good 2023
+                  JPMC Code for Good 2023
                 </strong>{' '}
-                — 1st place project to make a digital literacy platform in 24
-                hours.
+                — 1st place on the Pyramid CDC challenge, a digital literacy
+                platform built in 24 hours.
               </li>
               <li>
-                <strong className='text-foreground'>SnapVault</strong> — App
-                that houses a pipeline to archive a user&apos;s Snapchat
-                Memories for media ownership and portability.
+                <strong className='text-foreground'>SnapVault</strong> —
+                open-source desktop app that restores dates, GPS and overlays to
+                a Snapchat Memories export.
+              </li>
+              <li>
+                <strong className='text-foreground'>CoffeeBuddy</strong> —
+                caffeine tracker with native Android and iOS apps on a shared
+                Kotlin Multiplatform engine.
+              </li>
+              <li>
+                <strong className='text-foreground'>PairUp</strong> — an
+                early-stage startup, co-founded with three other OSU students,
+                for finding people to go to events with.
               </li>
               <li>
                 <strong className='text-foreground'>HDNCHQ Server</strong> —
-                Self-hosted Plex, Nextcloud, and Vaultwarden with Docker,
-                improving uptime from 40% to 95%.
+                home server running media, file storage and security services in
+                Docker since 2019.
               </li>
             </ul>
             <Button asChild variant='outline' className='mt-2 text-primary'>
@@ -170,33 +221,53 @@ const AboutPage = () => {
         {/* Goals */}
         <Card className='shadow-md'>
           <CardHeader>
-            <CardTitle className='text-2xl font-bold'>
-              What&apos;s Next
-            </CardTitle>
+            <CardTitle className='text-2xl font-bold'>Right Now</CardTitle>
           </CardHeader>
           <CardContent className='space-y-4 text-muted-foreground'>
             <p>
-              I&apos;m excited to go deeper on Android development with Jetpack
-              Compose and to keep pushing on the kinds of products that reach
-              people at scale.
+              Day to day I&apos;m working on the Chase Android app. On my own
+              time I&apos;m building CoffeeBuddy, adding to SnapVault, and
+              working with three other OSU students on PairUp.
             </p>
             <p>
-              On the side, I&apos;m continuing to build out personal projects —
-              AI tooling, self-hosted infrastructure, and wherever curiosity
-              takes me next.
-            </p>
-            <p>
-              I&apos;m currently working on my project SnapVault and looking
-              forward to feedback and scaling it! Data ownership is something I
-              believe a lot in, and I hope to appeal to other likeminded people.
-              Check it out!
+              I care about data ownership, which is why SnapVault and CanvasDL
+              exist: both help you keep a local copy of data that lives on
+              someone else&apos;s servers.
             </p>
             <Button asChild>
-              <Link href='/contact'>Let&apos;s Connect</Link>
+              <Link href='/contact'>Get in touch</Link>
             </Button>
           </CardContent>
         </Card>
       </div>
+
+      {/* Experience & education */}
+      <Card className='shadow-md'>
+        <CardHeader>
+          <CardTitle className='text-2xl font-bold'>
+            Experience &amp; Education
+          </CardTitle>
+        </CardHeader>
+        <CardContent>
+          <ul className='divide-y divide-border'>
+            {experience.map(({ role, org, dates }) => (
+              <li
+                key={`${role}-${dates}`}
+                className='flex flex-col gap-1 py-3 sm:flex-row sm:items-baseline sm:justify-between'
+              >
+                <div>
+                  <p className='font-medium'>{role}</p>
+                  <p className='text-sm text-muted-foreground'>{org}</p>
+                </div>
+                <p className='text-sm text-muted-foreground'>{dates}</p>
+              </li>
+            ))}
+          </ul>
+          <Button asChild variant='outline' className='mt-4 text-primary'>
+            <Link href='/resume'>View resume</Link>
+          </Button>
+        </CardContent>
+      </Card>
 
       {/* Skills section */}
       <Card className='shadow-md'>

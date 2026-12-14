@@ -14,11 +14,11 @@ export const metadata: Metadata = {
     template: '%s | naj-dev',
   },
   description:
-    'Christian Coulibaly — Mobile Software Engineer at JPMorgan Chase.',
+    'Christian Coulibaly, Software Engineer (Mobile Development) at JPMorgan Chase. Projects, experience and resume.',
   openGraph: {
     title: 'Christian Coulibaly | naj-dev',
     description:
-      'Mobile Software Engineer at JPMorgan Chase.',
+      'Software Engineer (Mobile Development) at JPMorgan Chase. Projects, experience and resume.',
     url: 'https://naj-dev.com',
     siteName: 'naj-dev',
     locale: 'en_US',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Christian Coulibaly | naj-dev',
     description:
-      'Mobile Software Engineer at JPMorgan Chase.',
+      'Software Engineer (Mobile Development) at JPMorgan Chase. Projects, experience and resume.',
     images: ['/images/og-image.jpg'],
   },
   robots: {

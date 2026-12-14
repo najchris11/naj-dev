@@ -1,7 +1,68 @@
 [
   {
+    "title": "JPMorgan Chase — Software Engineer, Mobile Development",
+    "description": "Android engineer on the Chase mobile app team, working in Kotlin with Jetpack Compose and MVVM. The app is used by 70M+ people.",
+    "techStack": ["Kotlin", "Jetpack Compose", "MVVM", "Android"],
+    "githubRepo": null,
+    "status": "Ongoing",
+    "date": "July 2026 - Present",
+    "featured": true
+  },
+  {
+    "title": "JPMorgan Chase — Software Engineering Intern, Mobile Development",
+    "description": "Android intern on the Chase app team. Moved the team's merchandising tiles to Jetpack Compose and built a tool for previewing every tile template.",
+    "techStack": [
+      "Kotlin",
+      "Jetpack Compose",
+      "MVVM",
+      "Android",
+      "Kotlin Coroutines",
+      "Glide"
+    ],
+    "achievements": [
+      "Self-taught Jetpack Compose and MVVM to contribute to the Chase Android app, which is used by 70M+ users",
+      "Built a merchandising tile template driven by Adobe Experience Manager (AEM) data",
+      "Developed an internal debugging tool that lets developers swap between all merchandising templates at runtime",
+      "Led the team's migration of its merchandising tiles to Jetpack Compose, using Glide for image loading and Kotlin coroutines for async work"
+    ],
+    "githubRepo": null,
+    "status": "Completed",
+    "date": "June 2025 - May 2026",
+    "featured": true
+  },
+  {
+    "title": "JPMorgan Chase — Software Engineering Intern, Full Stack Web Development",
+    "description": "Rebuilt the UI of an internal financial tool used for 1000+ global legal entities, moving it from a legacy JSP application to React.",
+    "techStack": ["React", "Redux", "TypeScript", "Jest", "Webpack"],
+    "achievements": [
+      "Moved the tool's UI from JSP to a React frontend, designed to cut task time by up to 50% for 1000+ global legal entities",
+      "Split the new frontend into microfrontends on top of the existing APIs, so it could be integrated with the legacy system in stages",
+      "Worked on the redesign independently in Columbus while coordinating with developers, designers and managers in other time zones through Jira",
+      "Wrote unit tests with Jest and React Redux"
+    ],
+    "githubRepo": null,
+    "status": "Completed",
+    "date": "June 2024 - May 2025",
+    "featured": true
+  },
+  {
+    "title": "JPMC Global Hackathon — Internal Mobility Assistant (1st Place, Columbus)",
+    "description": "An internal mobility assistant that matches JPMorgan Chase employees to better-fit internal roles. It won 1st place out of 64 teams at the Columbus division.",
+    "techStack": ["React", "Python", "OpenAI API", "NLP"],
+    "achievements": [
+      "Won 1st place out of 64 teams at the Columbus division of JPMorgan Chase's 10th Annual Global Hackathon",
+      "Wrote the Python backend that compares resumes against job descriptions with NLP techniques and Counter-based term overlap, then scores best-fit internal roles",
+      "Worked with the frontend, backend and agentic AI teams on a chatbot-driven platform with role matching and automated outreach workflows"
+    ],
+    "githubRepo": null,
+    "role": "Fullstack Developer",
+    "status": "Completed",
+    "date": "June 2025",
+    "featured": true
+  },
+  {
     "title": "SnapVault",
-    "description": "A cross-platform app that turns a raw Snapchat data export into an organized, deduplicated media library. Rebuilds Snapchat's photo/video overlays into single files.",
+    "description": "Open-source desktop app that restores capture dates, GPS and merged overlays to a Snapchat Memories export. ZIP imports run locally on macOS, Windows and Linux.",
     "image": null,
     "imageDescription": null,
     "githubRepo": "https://github.com/najchris11/snapchat-memories-downloader",
@@ -16,84 +77,142 @@
       "ExifTool"
     ],
     "achievements": [
-      "Built a zip-import pipeline that parses Snapchat's multi-file export format, correlates JSON/HTML metadata, and reconstructs GPS and timestamp data per file",
-      "Implemented hardware-accelerated video encoding, falling back to software encoding when unavailable",
-      "Set up CI that builds native macOS, Windows, and Linux installers on every push to main"
+      "Recovered time-of-day and GPS for ZIP exports by matching each file's archive timestamp second-for-second against memories_history.json, and left GPS out when records disagreed",
+      "Merged Snapchat's -main and -overlay pairs into single files with FFmpeg, using GPU encoders (NVENC, VideoToolbox, QSV, VAAPI, AMF) after a runtime probe and falling back to software encoding",
+      "Wrote a manually triggered release workflow that builds macOS (arm64 and x64), Windows and Linux installers and publishes nothing unless every platform passes"
     ],
     "status": "In Progress",
-    "date": "December 2025 - Present"
+    "date": "December 2025 - Present",
+    "additionalNotes": "Independent project, not affiliated with Snap Inc. Licensed GPL-3.0.",
+    "featured": true
   },
   {
-    "title": "Naj-Dev Portfolio Website",
-    "description": "A modern portfolio website showcasing my projects, skills, and experience, built using Next.js and other technologies.",
-    "techStack": ["Next.js", "TypeScript", "ShadCN UI", "Vercel"],
-    "achievements": [
-      "Designed a visually appealing and responsive user interface.",
-      "Showcased a dynamic project list with support for embedded videos and images."
+    "title": "CoffeeBuddy",
+    "description": "Caffeine tracker with native Compose and SwiftUI apps on one shared Kotlin Multiplatform engine. It models caffeine decay and estimates the latest time for a next drink before bedtime.",
+    "techStack": [
+      "Kotlin Multiplatform",
+      "Jetpack Compose",
+      "SwiftUI",
+      "Room",
+      "Health Connect"
     ],
-    "githubRepo": "https://github.com/najchris11/naj-dev",
-    "status": "Ongoing",
-    "date": "2024 - Present",
-    "additionalNotes": "Future plans include integrating the T3 stack for backend support, user interactions, and advanced animations leveraging server-side rendering for enhanced performance."
-  },
-  {
-    "title": "JPMorgan Chase — Mobile Development Intern",
-    "description": "Working on the Chase Android app — used by 70M+ customers — self-teaching Jetpack Compose and MVVM patterns.",
-    "techStack": ["Kotlin", "Jetpack Compose", "MVVM", "Android", "Java"],
     "achievements": [
-      "Self-taught Jetpack Compose and MVVM patterns to accelerate onboarding and contribute to the Chase Android app used by 70M+ users.",
-      "Worked on features as well as defects on their scrum team, gaining experience in Android development, code reviews, and agile practices.",
-      "Created a playground application to help onboard new developers to Chase's Android app codebase, demonstrating best practices and common patterns."
+      "Wrote a shared Kotlin Multiplatform engine that models remaining caffeine per drink with a configurable half-life and computes a next-drink cutoff for a target bedtime",
+      "Built native Android (Jetpack Compose, Room) and iOS (SwiftUI) interfaces on that engine, with adaptive layouts for wide windows",
+      "Added an Android sleep comparison from Health Connect data that needs at least three confirmed nights per group and reports results as associations, not causation"
     ],
     "githubRepo": null,
-    "status": "Completed",
-    "date": "June 2025 - May 2026"
+    "status": "In Progress",
+    "date": "October 2026 - Present",
+    "additionalNotes": "Not yet published to an app store. iOS HealthKit and sleep trends are deferred.",
+    "featured": true
   },
   {
-    "title": "JPMC Global Hackathon — Internal Mobility Assistant (1st Place, Columbus)",
-    "description": "Built an internal mobility assistant to help JPMorgan Chase employees discover and transition into better-aligned roles.",
-    "techStack": ["React", "Python", "OpenAI API", "NLP"],
+    "title": "PairUp",
+    "description": "Early-stage startup that helps people find a real event and someone to go with. The current prototype runs on Base44, and a native Android and iOS app is planned.",
+    "techStack": ["Next.js", "TypeScript", "Supabase", "Base44"],
     "achievements": [
-      "Won 1st place out of 64 teams at the Columbus division of JPMorgan Chase's 10th Annual Global Hackathon.",
-      "Built a backend system using NLP techniques to compare user resumes against job descriptions, scoring overlap to surface best-fit internal roles.",
-      "Collaborated across frontend, backend, and agentic AI teams to deliver a chatbot-driven platform with role-matching logic and automated outreach workflows."
+      "Built a Base44 prototype with event discovery, category and city filters, event creation, My Events and messaging",
+      "Built the Next.js pitch site, including a separate section for prospective local-business partners",
+      "Scaffolded a Supabase-backed admin dashboard and a mobile client, with the mobile app slated to move to Kotlin Multiplatform and native Compose and SwiftUI interfaces"
+    ],
+    "githubRepo": null,
+    "role": "One of four founders",
+    "status": "In Progress",
+    "date": "February 2026 - Present",
+    "additionalNotes": "Founded by four Ohio State students. The first pilot targets college students in Columbus.",
+    "featured": true
+  },
+  {
+    "title": "JPMC Code for Good - CTRL-R (1st Place, Pyramid CDC)",
+    "description": "A digital literacy platform built in 24 hours for Pyramid CDC, a Columbus non-profit working on digital access in underserved Ohio communities.",
+    "techStack": ["React", "Node.js", "Firebase", "Tailwind CSS", "AWS EC2"],
+    "achievements": [
+      "Won the Pyramid CDC challenge at the JPMorgan Chase Code for Good hackathon",
+      "Built personalized course paths with gamification to encourage retention",
+      "Configured the Firebase store and authentication and integrated them across the codebase"
     ],
     "githubRepo": null,
     "role": "Fullstack Developer",
     "status": "Completed",
-    "date": "June 2025",
-    "additionalNotes": "Built during JPMC's 10th Annual Global Hackathon. The Columbus division had 64 competing teams."
+    "date": "Nov 2023",
+    "featured": true
   },
   {
-    "title": "JPMorgan Chase — Full Stack Web Development Intern",
-    "description": "Modernized an internal financial tool's UI for 1000+ global legal entities, transitioning from a legacy JSP application to a responsive React app.",
-    "techStack": ["React", "Redux", "Jest", "Webpack", "TypeScript"],
+    "title": "CanvasDL",
+    "description": "Chrome extension that archives Canvas LMS courses into an offline, searchable HTML site before you lose access to them.",
+    "techStack": [
+      "TypeScript",
+      "Vite",
+      "Chrome Extension (Manifest V3)",
+      "JSZip",
+      "lunr.js"
+    ],
     "achievements": [
-      "Pioneered the modernization of an internal financial tool's UI, transitioning from an outdated JSP application to a responsive React frontend designed to reduce task time by up to 50% for 1000+ global legal entities.",
-      "Worked independently on the UI/UX redesign in Columbus while coordinating closely with an international team of developers, designers, and managers using Jira.",
-      "Modularized the new frontend using a microfrontend architecture and existing APIs, enabling partial integration with the legacy system and comprehensive testing with Jest and Webpack."
+      "Archived assignments, submissions, grades, modules, discussions, pages and files into a single zip",
+      "Added offline full-text search with lunr.js",
+      "Rewrote Canvas-hosted inline images to local paths so archives open without a network connection"
+    ],
+    "githubRepo": "https://github.com/najchris11/canvasdl",
+    "status": "Completed",
+    "date": "May 2026",
+    "featured": true
+  },
+  {
+    "title": "HDNCHQ Server",
+    "description": "Self-hosted home server for media, file storage and security services, run in Docker since 2019 for dozens of users in several countries.",
+    "techStack": ["Unraid", "Docker", "SWAG", "Cloudflare Tunnels", "OpenWRT"],
+    "achievements": [
+      "Raised uptime from about 40% to 95% on a Docker-based Unraid setup",
+      "Routed external access through SWAG and Cloudflare Tunnels on an OpenWRT network"
     ],
     "githubRepo": null,
-    "status": "Completed",
-    "date": "June 2024 - May 2025",
-    "additionalNotes": "Strong focus on independent development, cross-timezone communication, and unit testing discipline."
+    "status": "Ongoing",
+    "date": "2019 - Present",
+    "image": "hdnchq.jpg",
+    "imageDescription": "HDNCHQ Server with side panel removed.",
+    "featured": true
+  },
+  {
+    "title": "Beets — ftintitle Fixes (Open Pull Request)",
+    "description": "Fixes to the ftintitle plugin in beets, which moves featured artists from the artist field into the title. They correct three cases that corrupted or dropped artist credits.",
+    "techStack": ["Python", "Beets"],
+    "achievements": [
+      "Opened pull request #7101 against beetbox/beets covering mid-string featured brackets, sort-name truncation and credits lost to custom title words",
+      "Added tests for format-field and mismatched-bracket edge cases"
+    ],
+    "githubRepo": "https://github.com/beetbox/beets/pull/7101",
+    "status": "In Progress",
+    "date": "October 2026",
+    "additionalNotes": "The pull request is open and has not been merged.",
+    "featured": true
+  },
+  {
+    "title": "Naj-Dev Portfolio Website",
+    "description": "This site: Next.js, TypeScript and shadcn/ui on Vercel behind Cloudflare, with project data kept in a single JSON file.",
+    "techStack": ["Next.js", "TypeScript", "shadcn/ui", "Vercel"],
+    "achievements": [
+      "Built a searchable, filterable project list with a detail dialog that supports images and embedded video"
+    ],
+    "githubRepo": "https://github.com/najchris11/naj-dev",
+    "status": "Ongoing",
+    "date": "2024 - Present"
   },
   {
     "title": "Breakout Simulation Labs",
-    "description": "A multi-part lab series for creating and enhancing a Breakout game simulation.",
+    "description": "A multi-part lab series for building a Breakout game in C, from a single ball and paddle to linked-list-managed objects.",
     "techStack": [
       "C",
+      "x86 Assembly",
       "Dynamic Memory",
       "Makefile",
-      "Graphics Library",
-      "Text Mode Debugging"
+      "Graphics Library"
     ],
     "achievements": [
-      "Built a foundational game simulation in Lab 2 with single ball, paddle, and block mechanics.",
-      "Extended functionality in Lab 3 to support multiple objects, scoring, and linked list integration.",
-      "Developed custom linked list functions in Lab 4, including `insert`, `deleteSome`, `iterate`, and `sort`.",
-      "Implemented advanced memory management techniques to handle allocation failures gracefully.",
-      "Enhanced game mechanics with paddle deflection, bonus modes, and optimized output."
+      "Built the base simulation in Lab 2 with a single ball, a paddle and blocks",
+      "Extended it in Lab 3 to multiple objects and scoring, backed by a linked list",
+      "Wrote the linked list functions in Lab 4: insert, deleteSome, iterate and sort",
+      "Handled allocation failures without crashing"
     ],
     "githubRepo": null,
     "status": "Completed",
@@ -101,84 +220,64 @@
   },
   {
     "title": "Jump The Broom Books Website",
-    "description": "A responsive website for Jump The Broom Books, showcasing its offerings and providing an online presence.",
+    "description": "Responsive website for Jump The Broom Books that lists its catalog.",
     "techStack": ["Next.js", "React", "Material UI", "Vercel"],
     "achievements": [
-      "Created a user-friendly website to enhance visibility and engagement with their book catalog.",
-      "Ensured responsive design across devices.",
-      "Reached tens of thousands of free ebook downloads on the Amazon Kindle store."
+      "Built responsive layouts that work across phones and desktops"
     ],
     "githubRepo": "https://github.com/najchris11/jtbbooks",
     "status": "Completed",
     "date": "2024 - 2025",
+    "additionalNotes": "The publisher's free ebooks on the Amazon Kindle store have reached tens of thousands of downloads.",
     "image": "jtbbooks.jpeg",
     "imageDescription": "Jump The Broom Books Website Screenshot"
   },
   {
     "title": "Next.js Lightweight CMS",
-    "description": "A lightweight CMS built with Next.js for dynamic content management, designed for portfolio projects and small-scale websites.",
-    "techStack": ["Next.js", "TypeScript", "ShadCN UI", "Vercel"],
+    "description": "A lightweight CMS built with Next.js for managing content on portfolio projects and small sites.",
+    "techStack": ["Next.js", "TypeScript", "shadcn/ui", "Vercel"],
     "achievements": [
-      "Integrated rich-text editing and Markdown support for posts.",
-      "Designed a modular architecture to support scalability across different applications.",
-      "Planned for dynamic content management via a headless CMS setup."
+      "Added rich-text editing and Markdown support for posts",
+      "Structured it as modules so it can be reused across applications"
     ],
     "githubRepo": null,
     "status": "In Progress",
     "date": "2024 - Present",
-    "additionalNotes": "This project will serve as the foundation for several portfolio pieces, including a new iteration of M.C. Jeter's site."
+    "additionalNotes": "A headless CMS setup is planned. It is meant to power a new version of M.C. Jeter's site."
   },
   {
     "title": "AI-Powered Playlist Generator",
-    "description": "A machine learning project designed to analyze Last.fm data and generate 20-song playlists based on user preferences and song similarities.",
+    "description": "Python project that reads Last.fm listening history and generates 20-song playlists from user preferences and song similarity.",
     "techStack": ["Python", "Last.fm API"],
     "achievements": [
-      "Developed a pipeline to fetch and process user listening data from the Last.fm API.",
-      "Designed an intuitive interface for generating and exporting playlists."
+      "Wrote a pipeline that fetches and processes a user's listening data from the Last.fm API"
     ],
     "githubRepo": null,
     "status": "Completed",
     "date": "2024 - 2025",
-    "additionalNotes": "This project did eventually pivot and turn into the beetjuice project."
+    "additionalNotes": "This project later turned into the beetjuice project."
   },
   {
     "title": "ECE 2360 Final Project",
-    "description": "Temperature-activated lamp with RGB LED, LCD, and buzzer functionality.",
+    "description": "Temperature-activated lamp with an RGB LED, LCD and buzzer, built on an Arduino.",
     "techStack": ["Arduino IDE", "C++", "DHT Sensor", "RGB LED", "LCD Display"],
     "achievements": [
-      "Combined sensors and microcontroller programming to create a cohesive hardware project",
-      "Resolved hardware and software troubleshooting challenges"
+      "Read temperature from a DHT sensor and drove the RGB LED, LCD and buzzer from it",
+      "Used GitHub to collaborate on the shared codebase"
     ],
     "githubRepo": "https://github.com/najchris11/ECE-2360-Final",
     "role": "Embedded Developer",
     "status": "Completed",
     "date": "Spring 2024",
-    "additionalNotes": "Learned new hardware components and applied GitHub for collaboration.",
     "image": "ece2360.jpg",
     "imageDescription": "Picture of breadboard powered down."
   },
   {
-    "title": "JPMC Code for Good - CTRL-R (1st Place, Pyramid CDC)",
-    "description": "A digital literacy platform built in 24 hours for Pyramid CDC, a Columbus non-profit improving digital access in underserved Ohio communities.",
-    "techStack": ["React", "Node.js", "Firebase", "Tailwind CSS", "AWS EC2"],
-    "achievements": [
-      "Awarded challenge winner for Pyramid CDC at the JPMorgan Chase Code for Good Hackathon, competing to improve digital literacy for 1000+ Ohio residents.",
-      "Developed personalized course paths with gamification mechanics to boost engagement and retention.",
-      "Specialized in configuring the Firebase store and authentication, integrating it into the full codebase.",
-      "Collaborated with a cross-functional team to ship a fully functional, user-friendly platform in 24 hours."
-    ],
-    "githubRepo": null,
-    "role": "Fullstack Developer",
-    "status": "Completed",
-    "date": "Nov 2023"
-  },
-  {
     "title": "M.C. Jeter's Website",
-    "description": "A portfolio website for M.C. Jeter showcasing her authorial works.",
+    "description": "Portfolio website for author M.C. Jeter that lists her books.",
     "techStack": ["HTML", "Bootstrap", "Vercel"],
     "achievements": [
-      "Faster load times with a revamped design",
-      "Estimated 25% uplift in sales and social media interactions"
+      "Rebuilt the site with a new design and faster load times"
     ],
     "githubRepo": "https://github.com/najchris11/mcjeterbooks",
     "status": "Completed",
@@ -187,36 +286,17 @@
     "imageDescription": "M.C. Jeter's Website Screenshot"
   },
   {
-    "title": "HDNCHQ Server Management",
-    "description": "Managed and optimized a personal server for hosting media and productivity tools.",
-    "techStack": ["Unraid", "Docker", "SWAG", "Cloudflare Tunnels", "OpenWRT"],
-    "achievements": [
-      "Improved server uptime from ~40% to 95%",
-      "Sextupled server performance with better resource allocation and hardware upgrades"
-    ],
-    "githubRepo": null,
-    "status": "Ongoing",
-    "date": "2019 - Present",
-    "additionalNotes": "Showcased advanced configuration skills and self-hosting expertise.",
-    "image": "hdnchq.jpg",
-    "imageDescription": "HDNCHQ Server with side panel removed."
-  },
-  {
     "title": "Naj's PCs",
-    "description": "A series of custom PC builds designed for resale, personal use, and clients, focusing on gaming, productivity, and server applications.",
+    "description": "Custom PC builds for resale, personal use and clients, including gaming machines and home servers.",
     "techStack": [
-      "System Building and Compatibility Analysis",
-      "Hardware Debugging and Testing",
-      "OS Installation and Configuration",
-      "Cooling and Power Optimization",
-      "Performance Benchmarking",
-      "Software Installation and Validation"
+      "System building",
+      "Hardware debugging",
+      "OS installation",
+      "Performance benchmarking"
     ],
     "achievements": [
-      "Delivered high-performance gaming PCs and silent, efficient servers tailored to client needs.",
-      "Optimized hardware configurations for reliability and maximum efficiency.",
-      "Successfully debugged and resolved compatibility issues in complex builds.",
-      "Configured operating systems, software, and drivers for smooth user experiences."
+      "Built gaming PCs and quiet, efficient servers to client requirements",
+      "Diagnosed compatibility problems in complex builds"
     ],
     "githubRepo": null,
     "status": "Ongoing",
@@ -226,29 +306,28 @@
   },
   {
     "title": "XPS9570-Opencore-IntelWifi",
-    "description": "An OpenCore EFI configuration for the Dell XPS 15 9570 with Intel WiFi, enabling macOS installation and optimization.",
+    "description": "OpenCore EFI configuration for running macOS on the Dell XPS 15 9570 with Intel WiFi.",
     "techStack": [
       "OpenCore",
       "ACPI Source Language (ASL)",
       "Hackintosh Customization"
     ],
     "achievements": [
-      "Provided a tailored EFI folder for macOS installation.",
-      "Included necessary ACPI patches and kexts for hardware functionality.",
-      "Facilitated a seamless macOS experience on non-Apple hardware."
+      "Published a ready-to-use EFI folder for macOS installation",
+      "Included the ACPI patches and kexts the hardware needs to work"
     ],
     "githubRepo": "https://github.com/najchris11/XPS9570-Opencore-IntelWifi",
     "status": "Completed",
     "date": "2021",
-    "additionalNotes": "No longer updated; users are directed to alternative repositories for continued support."
+    "additionalNotes": "No longer updated; the README points to other repositories for continued support."
   },
   {
     "title": "Mobile App Development Projects",
-    "description": "A collection of mobile applications developed using C# and Xamarin.Forms.",
+    "description": "Mobile apps built with C# and Xamarin.Forms, including AudioPlayer and JSONDemo.",
     "techStack": ["C#", "Xamarin.Forms", "SQL", "Visual Studio"],
     "achievements": [
-      "Created various mobile apps, including AudioPlayer and JSONDemo",
-      "Gained experience in database integration for data persistence"
+      "Built several apps, including AudioPlayer and JSONDemo",
+      "Added database persistence with SQL"
     ],
     "githubRepo": "https://github.com/najchris11/Mobile-App-Dev-Projects",
     "status": "Completed",
@@ -256,40 +335,35 @@
   },
   {
     "title": "Web Application Development Final Project",
-    "description": "Web application consuming a RESTful API, developed during a Web App Development course.",
+    "description": "PHP and JavaScript web app that consumes a RESTful API, built for a web development course.",
     "techStack": ["HTML", "CSS (Bootstrap)", "JavaScript", "PHP"],
     "achievements": [
-      "Responsive design implemented with Bootstrap",
-      "Dynamic content fetching from external APIs"
+      "Built a responsive interface with Bootstrap",
+      "Fetched dynamic content from external APIs"
     ],
     "githubRepo": "https://github.com/najchris11/Web-App-Development-Final",
     "status": "Completed",
     "date": "Spring 2021",
-    "additionalNotes": "Certain features may be limited due to removed API keys. Application is no longer deployed."
+    "additionalNotes": "Some features no longer work because the API keys were removed. The app is no longer deployed."
   },
   {
     "title": "Movie Center",
-    "description": "A Java-based application developed by my team Aviato for managing and viewing movie collections.",
+    "description": "Java desktop application for managing and viewing movie collections, built by my team Aviato.",
     "image": null,
     "imageDescription": null,
     "youtubeUrl": null,
     "techStack": ["Java"],
-    "achievements": [
-      "Developed a functional GUI for movie management",
-      "Implemented features for adding, viewing, and organizing movies"
-    ],
+    "achievements": ["Built a GUI for adding, viewing and organizing movies"],
     "date": "2021",
     "status": "Completed",
     "githubRepo": "https://github.com/hanhanhan0831/Movie-Center"
   },
   {
     "title": "Checklist",
-    "description": "A desktop application developed using Java Swing to provide users with a simple and intuitive interface for creating and managing checklists.",
+    "description": "Java Swing desktop application for creating and managing checklists.",
     "techStack": ["Java", "Swing", "JFrame"],
     "achievements": [
-      "Designed a user-friendly interface for task management.",
-      "Implemented basic file operations for saving and loading checklists.",
-      "Gained experience in desktop application development with Java."
+      "Added saving and loading of checklists to and from files"
     ],
     "githubRepo": "https://github.com/najchris11/Checklist",
     "status": "Completed",
@@ -298,13 +372,9 @@
   },
   {
     "title": "Java Projects Repository",
-    "description": "A compilation of Java projects showcasing various programming concepts and problem-solving skills.",
+    "description": "Assorted Java programs from early on, including a barcode encoder and a class generator.",
     "techStack": ["Java", "Eclipse IDE"],
-    "achievements": [
-      "Developed multiple applications, including a Barcode Encoder and Class Generator.",
-      "Applied object-oriented programming principles effectively.",
-      "Gained experience in implementing algorithms and designing reusable code."
-    ],
+    "achievements": ["Wrote a Barcode Encoder and a Class Generator"],
     "githubRepo": "https://github.com/najchris11/java-projects",
     "status": "Completed",
     "date": "2019"

@@ -12,4 +12,5 @@ export interface Project {
   status?: string;
   date: string;
   additionalNotes?: string;
+  featured?: boolean;
 }
