@@ -15,14 +15,14 @@ const contacts = [
     label: 'Email',
     value: 'najchris11@yahoo.com',
     href: 'mailto:najchris11@yahoo.com',
-    description: 'Best for direct, longer-form inquiries.',
+    description: 'The best way to reach me.',
   },
   {
     icon: FaLinkedin,
     label: 'LinkedIn',
     value: 'christiancoulibaly',
     href: 'https://linkedin.com/in/christiancoulibaly',
-    description: 'Professional networking and opportunities.',
+    description: 'Work history and professional contact.',
   },
   {
     icon: FaGithub,
@@ -39,8 +39,8 @@ export default function ContactPage() {
       <div>
         <h1 className='text-4xl font-extrabold tracking-tight'>Get in Touch</h1>
         <p className='mt-3 text-lg text-muted-foreground'>
-          Whether you have a project in mind, a question, or just want to say
-          hello — I&apos;m always happy to hear from you.
+          Email is the quickest way to reach me. I&apos;m also on LinkedIn and
+          GitHub.
         </p>
       </div>
 
@@ -67,10 +67,6 @@ export default function ContactPage() {
           </Card>
         ))}
       </div>
-
-      <p className='text-sm text-muted-foreground'>
-        I typically respond within a day or two. Looking forward to connecting!
-      </p>
     </section>
   );
 }
